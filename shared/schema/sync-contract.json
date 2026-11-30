@@ -1,0 +1,76 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "WellBe Daily Sync Contract",
+  "description": "Shared Firestore document contract between Android and macOS clients. Only daily summaries and user-selected records are synced; never full URLs, page titles, raw sensor streams, or minute-by-minute event logs.",
+  "version": "1.0.0",
+  "firestorePaths": {
+    "userProfile": "users/{uid}",
+    "dailySummary": "users/{uid}/dailySummaries/{yyyy-MM-dd}",
+    "habits": "users/{uid}/habits/{habitId}",
+    "reductionSettings": "users/{uid}/settings/reduction",
+    "scoreWeights": "users/{uid}/settings/scoreWeights",
+    "digitalBalanceSettings": "users/{uid}/settings/digitalBalance"
+  },
+  "dailySummaryDocument": {
+    "date": "YYYY-MM-DD",
+    "updatedAtEpochMs": 0,
+    "score": {
+      "value": 0,
+      "availableDomains": ["mood", "sleep", "movement", "tasks", "digitalBalance"],
+      "missingDomains": [],
+      "domainScores": {
+        "mood": null,
+        "sleep": null,
+        "movement": null,
+        "tasks": null,
+        "digitalBalance": null
+      }
+    },
+    "checkIn": {
+      "moodLevel": 3,
+      "energyLevel": 3,
+      "sleepQualityLevel": 3,
+      "note": "",
+      "recordedAtEpochMs": 0
+    },
+    "healthSummary": {
+      "steps": null,
+      "sleepMinutes": null,
+      "exerciseMinutes": null,
+      "distanceMeters": null,
+      "totalCaloriesKcal": null,
+      "avgHeartRateBpm": null,
+      "restingHeartRateBpm": null,
+      "oxygenSaturationPct": null,
+      "sourceLabel": "missing",
+      "sourcePackage": null,
+      "verificationStatus": "missing",
+      "lastSyncedEpochMs": null
+    },
+    "digitalBalance": {
+      "androidActiveMinutes": null,
+      "androidSocialMinutes": null,
+      "androidTopApps": [],
+      "androidStatus": "missing",
+      "androidUpdatedAtEpochMs": 0,
+      "macActiveMinutes": null,
+      "macSocialMinutes": null,
+      "macTopApps": [],
+      "macTopDomains": [],
+      "macStatus": "missing",
+      "macUpdatedAtEpochMs": 0
+    },
+    "taskStatuses": {
+      "habitId": "completed | partial | skipped | not_done"
+    },
+    "reductionSummary": {
+      "smokingCount": null,
+      "smokingCravingLevel": null,
+      "smokingTrigger": "",
+      "masturbationCount": null,
+      "masturbationCravingLevel": null,
+      "masturbationTrigger": "",
+      "syncSensitiveToCloud": false
+    }
+  }
+}

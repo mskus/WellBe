@@ -1,0 +1,456 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		A10000010000000000000001 /* WellBeModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = F10000010000000000000001 /* WellBeModels.swift */; };
+		A10000020000000000000001 /* LocalWellBeStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = F10000020000000000000001 /* LocalWellBeStore.swift */; };
+		A10000030000000000000001 /* FirestoreSyncService.swift in Sources */ = {isa = PBXBuildFile; fileRef = F10000030000000000000001 /* FirestoreSyncService.swift */; };
+		A20000010000000000000001 /* WellBeMacApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = F20000010000000000000001 /* WellBeMacApp.swift */; };
+		A20000020000000000000001 /* MacUsageObserver.swift in Sources */ = {isa = PBXBuildFile; fileRef = F20000020000000000000001 /* MacUsageObserver.swift */; };
+		A20000030000000000000001 /* WellBeMacViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = F20000030000000000000001 /* WellBeMacViewModel.swift */; };
+		A20000040000000000000001 /* MenuBarPopoverView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F20000040000000000000001 /* MenuBarPopoverView.swift */; };
+		A20000050000000000000001 /* TodayMacView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F20000050000000000000001 /* TodayMacView.swift */; };
+		A20000060000000000000001 /* TrendsMacView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F20000060000000000000001 /* TrendsMacView.swift */; };
+		A20000070000000000000001 /* HabitsMacView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F20000070000000000000001 /* HabitsMacView.swift */; };
+		A20000080000000000000001 /* SourcesMacView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F20000080000000000000001 /* SourcesMacView.swift */; };
+		A20000090000000000000001 /* libWellBeCore.a in Frameworks */ = {isa = PBXBuildFile; fileRef = P10000010000000000000001 /* libWellBeCore.a */; };
+		A20000100000000000000001 /* WellBeMacWidgetExtension.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = P30000010000000000000001 /* WellBeMacWidgetExtension.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		A30000010000000000000001 /* WellBeMacWidget.swift in Sources */ = {isa = PBXBuildFile; fileRef = F30000010000000000000001 /* WellBeMacWidget.swift */; };
+		A30000020000000000000001 /* libWellBeCore.a in Frameworks */ = {isa = PBXBuildFile; fileRef = P10000010000000000000001 /* libWellBeCore.a */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		D10000010000000000000001 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 000000010000000000000001 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = T10000010000000000000001;
+			remoteInfo = WellBeCore;
+		};
+		D20000010000000000000001 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 000000010000000000000001 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = T30000010000000000000001;
+			remoteInfo = WellBeMacWidgetExtension;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		E20000010000000000000001 /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				A20000100000000000000001 /* WellBeMacWidgetExtension.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		F10000010000000000000001 /* WellBeModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WellBeModels.swift; sourceTree = "<group>"; };
+		F10000020000000000000001 /* LocalWellBeStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LocalWellBeStore.swift; sourceTree = "<group>"; };
+		F10000030000000000000001 /* FirestoreSyncService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FirestoreSyncService.swift; sourceTree = "<group>"; };
+		F20000010000000000000001 /* WellBeMacApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WellBeMacApp.swift; sourceTree = "<group>"; };
+		F20000020000000000000001 /* MacUsageObserver.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MacUsageObserver.swift; sourceTree = "<group>"; };
+		F20000030000000000000001 /* WellBeMacViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WellBeMacViewModel.swift; sourceTree = "<group>"; };
+		F20000040000000000000001 /* MenuBarPopoverView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MenuBarPopoverView.swift; sourceTree = "<group>"; };
+		F20000050000000000000001 /* TodayMacView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TodayMacView.swift; sourceTree = "<group>"; };
+		F20000060000000000000001 /* TrendsMacView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TrendsMacView.swift; sourceTree = "<group>"; };
+		F20000070000000000000001 /* HabitsMacView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HabitsMacView.swift; sourceTree = "<group>"; };
+		F20000080000000000000001 /* SourcesMacView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SourcesMacView.swift; sourceTree = "<group>"; };
+		F20000090000000000000001 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		F20000100000000000000001 /* WellBeMacApp.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = WellBeMacApp.entitlements; sourceTree = "<group>"; };
+		F30000010000000000000001 /* WellBeMacWidget.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WellBeMacWidget.swift; sourceTree = "<group>"; };
+		F30000020000000000000001 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		F30000030000000000000001 /* WellBeMacWidget.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = WellBeMacWidget.entitlements; sourceTree = "<group>"; };
+		P10000010000000000000001 /* libWellBeCore.a */ = {isa = PBXFileReference; explicitFileType = archive.ar; includeInIndex = 0; path = libWellBeCore.a; sourceTree = BUILT_PRODUCTS_DIR; };
+		P20000010000000000000001 /* WellBeMacApp.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = WellBeMacApp.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		P30000010000000000000001 /* WellBeMacWidgetExtension.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = WellBeMacWidgetExtension.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		B10000020000000000000001 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		B20000020000000000000001 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A20000090000000000000001 /* libWellBeCore.a in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		B30000020000000000000001 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A30000020000000000000001 /* libWellBeCore.a in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		G00000010000000000000001 = {
+			isa = PBXGroup;
+			children = (
+				G10000010000000000000001 /* Sources */,
+				G20000010000000000000001 /* App */,
+				G30000010000000000000001 /* WidgetExtension */,
+				G90000010000000000000001 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		G10000010000000000000001 /* Sources */ = {
+			isa = PBXGroup;
+			children = (
+				G10000020000000000000001 /* WellBeCore */,
+				G10000030000000000000001 /* WellBeMacApp */,
+			);
+			path = Sources;
+			sourceTree = "<group>";
+		};
+		G10000020000000000000001 /* WellBeCore */ = {
+			isa = PBXGroup;
+			children = (
+				F10000010000000000000001 /* WellBeModels.swift */,
+				F10000020000000000000001 /* LocalWellBeStore.swift */,
+				F10000030000000000000001 /* FirestoreSyncService.swift */,
+			);
+			path = WellBeCore;
+			sourceTree = "<group>";
+		};
+		G10000030000000000000001 /* WellBeMacApp */ = {
+			isa = PBXGroup;
+			children = (
+				F20000010000000000000001 /* WellBeMacApp.swift */,
+				F20000020000000000000001 /* MacUsageObserver.swift */,
+				F20000030000000000000001 /* WellBeMacViewModel.swift */,
+				G10000040000000000000001 /* Views */,
+			);
+			path = WellBeMacApp;
+			sourceTree = "<group>";
+		};
+		G10000040000000000000001 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				F20000040000000000000001 /* MenuBarPopoverView.swift */,
+				F20000050000000000000001 /* TodayMacView.swift */,
+				F20000060000000000000001 /* TrendsMacView.swift */,
+				F20000070000000000000001 /* HabitsMacView.swift */,
+				F20000080000000000000001 /* SourcesMacView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		G20000010000000000000001 /* App */ = {
+			isa = PBXGroup;
+			children = (
+				F20000090000000000000001 /* Info.plist */,
+				F20000100000000000000001 /* WellBeMacApp.entitlements */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		G30000010000000000000001 /* WidgetExtension */ = {
+			isa = PBXGroup;
+			children = (
+				F30000010000000000000001 /* WellBeMacWidget.swift */,
+				F30000020000000000000001 /* Info.plist */,
+				F30000030000000000000001 /* WellBeMacWidget.entitlements */,
+			);
+			path = WidgetExtension;
+			sourceTree = "<group>";
+		};
+		G90000010000000000000001 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				P10000010000000000000001 /* libWellBeCore.a */,
+				P20000010000000000000001 /* WellBeMacApp.app */,
+				P30000010000000000000001 /* WellBeMacWidgetExtension.appex */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		T10000010000000000000001 /* WellBeCore */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = C10000010000000000000001 /* Build configuration list for PBXNativeTarget "WellBeCore" */;
+			buildPhases = (
+				B10000010000000000000001 /* Sources */,
+				B10000020000000000000001 /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = WellBeCore;
+			productName = WellBeCore;
+			productReference = P10000010000000000000001 /* libWellBeCore.a */;
+			productType = "com.apple.product-type.library.static";
+		};
+		T20000010000000000000001 /* WellBeMacApp */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = C20000010000000000000001 /* Build configuration list for PBXNativeTarget "WellBeMacApp" */;
+			buildPhases = (
+				B20000010000000000000001 /* Sources */,
+				B20000020000000000000001 /* Frameworks */,
+				E20000010000000000000001 /* Embed Foundation Extensions */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				TD1000010000000000000001 /* PBXTargetDependency */,
+				TD2000010000000000000001 /* PBXTargetDependency */,
+			);
+			name = WellBeMacApp;
+			productName = WellBeMacApp;
+			productReference = P20000010000000000000001 /* WellBeMacApp.app */;
+			productType = "com.apple.product-type.application";
+		};
+		T30000010000000000000001 /* WellBeMacWidgetExtension */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = C30000010000000000000001 /* Build configuration list for PBXNativeTarget "WellBeMacWidgetExtension" */;
+			buildPhases = (
+				B30000010000000000000001 /* Sources */,
+				B30000020000000000000001 /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				TD3000010000000000000001 /* PBXTargetDependency */,
+			);
+			name = WellBeMacWidgetExtension;
+			productName = WellBeMacWidgetExtension;
+			productReference = P30000010000000000000001 /* WellBeMacWidgetExtension.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		000000010000000000000001 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1540;
+				LastUpgradeCheck = 1540;
+			};
+			buildConfigurationList = C00000010000000000000001 /* Build configuration list for PBXProject "WellBeMac" */;
+			compatibilityVersion = "Xcode 15.0";
+			developmentRegion = tr;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				tr,
+				en,
+			);
+			mainGroup = G00000010000000000000001;
+			productRefGroup = G90000010000000000000001 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				T10000010000000000000001 /* WellBeCore */,
+				T20000010000000000000001 /* WellBeMacApp */,
+				T30000010000000000000001 /* WellBeMacWidgetExtension */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXSourcesBuildPhase section */
+		B10000010000000000000001 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A10000010000000000000001 /* WellBeModels.swift in Sources */,
+				A10000020000000000000001 /* LocalWellBeStore.swift in Sources */,
+				A10000030000000000000001 /* FirestoreSyncService.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		B20000010000000000000001 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A20000010000000000000001 /* WellBeMacApp.swift in Sources */,
+				A20000020000000000000001 /* MacUsageObserver.swift in Sources */,
+				A20000030000000000000001 /* WellBeMacViewModel.swift in Sources */,
+				A20000040000000000000001 /* MenuBarPopoverView.swift in Sources */,
+				A20000050000000000000001 /* TodayMacView.swift in Sources */,
+				A20000060000000000000001 /* TrendsMacView.swift in Sources */,
+				A20000070000000000000001 /* HabitsMacView.swift in Sources */,
+				A20000080000000000000001 /* SourcesMacView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		B30000010000000000000001 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A30000010000000000000001 /* WellBeMacWidget.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		TD1000010000000000000001 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = T10000010000000000000001 /* WellBeCore */;
+			targetProxy = D10000010000000000000001 /* PBXContainerItemProxy */;
+		};
+		TD2000010000000000000001 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = T30000010000000000000001 /* WellBeMacWidgetExtension */;
+			targetProxy = D20000010000000000000001 /* PBXContainerItemProxy */;
+		};
+		TD3000010000000000000001 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = T10000010000000000000001 /* WellBeCore */;
+			targetProxy = D10000010000000000000001 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		BC0000010000000000000001 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				SDKROOT = macosx;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		BC0000020000000000000001 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				SDKROOT = macosx;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		BC1000010000000000000001 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				PRODUCT_NAME = WellBeCore;
+				SKIP_INSTALL = YES;
+			};
+			name = Debug;
+		};
+		BC1000020000000000000001 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				PRODUCT_NAME = WellBeCore;
+				SKIP_INSTALL = YES;
+			};
+			name = Release;
+		};
+		BC2000010000000000000001 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = App/WellBeMacApp.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				INFOPLIST_FILE = App/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/../Frameworks";
+				PRODUCT_BUNDLE_IDENTIFIER = com.wellbe.mac;
+				PRODUCT_NAME = WellBeMacApp;
+			};
+			name = Debug;
+		};
+		BC2000020000000000000001 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = App/WellBeMacApp.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				INFOPLIST_FILE = App/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/../Frameworks";
+				PRODUCT_BUNDLE_IDENTIFIER = com.wellbe.mac;
+				PRODUCT_NAME = WellBeMacApp;
+			};
+			name = Release;
+		};
+		BC3000010000000000000001 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = WidgetExtension/WellBeMacWidget.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				INFOPLIST_FILE = WidgetExtension/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/../Frameworks @executable_path/../../../../Frameworks";
+				PRODUCT_BUNDLE_IDENTIFIER = com.wellbe.mac.widget;
+				PRODUCT_NAME = WellBeMacWidgetExtension;
+				SKIP_INSTALL = YES;
+			};
+			name = Debug;
+		};
+		BC3000020000000000000001 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = WidgetExtension/WellBeMacWidget.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				INFOPLIST_FILE = WidgetExtension/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/../Frameworks @executable_path/../../../../Frameworks";
+				PRODUCT_BUNDLE_IDENTIFIER = com.wellbe.mac.widget;
+				PRODUCT_NAME = WellBeMacWidgetExtension;
+				SKIP_INSTALL = YES;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		C00000010000000000000001 /* Build configuration list for PBXProject "WellBeMac" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				BC0000010000000000000001 /* Debug */,
+				BC0000020000000000000001 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		C10000010000000000000001 /* Build configuration list for PBXNativeTarget "WellBeCore" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				BC1000010000000000000001 /* Debug */,
+				BC1000020000000000000001 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		C20000010000000000000001 /* Build configuration list for PBXNativeTarget "WellBeMacApp" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				BC2000010000000000000001 /* Debug */,
+				BC2000020000000000000001 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		C30000010000000000000001 /* Build configuration list for PBXNativeTarget "WellBeMacWidgetExtension" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				BC3000010000000000000001 /* Debug */,
+				BC3000020000000000000001 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 000000010000000000000001 /* Project object */;
+}
