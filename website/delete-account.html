@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="tr" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hesap ve Veri Silme — WellBe</title>
+  <meta name="description" content="WellBe hesabınızı ve bulut/yerel verilerinizi nasıl silebileceğinize dair adım adım rehber.">
+  <link rel="icon" type="image/png" href="assets/favicon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#icerik">Ana içeriğe atla</a>
+
+  <header class="site-header">
+    <div class="container nav-bar">
+      <a class="brand" href="index.html" aria-label="WellBe ana sayfa">
+        <img class="brand-icon" src="assets/app-icon.png" alt="WellBe uygulama ikonu" width="34" height="34">
+        <span>WellBe</span>
+      </a>
+
+      <nav class="nav-links" data-nav-links aria-label="Ana gezinme">
+        <a href="index.html#ozellikler">Özellikler</a>
+        <a href="index.html#indir">İndir</a>
+        <a href="index.html#pro">WellBe Pro</a>
+        <a href="privacy.html">Gizlilik</a>
+        <a href="terms.html">Koşullar</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button class="icon-btn" type="button" data-theme-toggle aria-label="Açık temaya geç" title="Tema değiştir">
+          <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+          </svg>
+        </button>
+        <a class="btn btn-primary btn-sm" href="index.html#indir">İndir</a>
+        <button class="icon-btn menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-label="Menüyü aç">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <path d="M4 7h16M4 12h16M4 17h16"></path>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="icerik">
+    <section class="legal-hero">
+      <div class="container">
+        <h1>Hesap ve Veri Silme</h1>
+        <p class="legal-meta">WellBe Android ve macOS · Google Play Veri Güvenliği uyumlu silme rehberi</p>
+      </div>
+    </section>
+
+    <div class="container legal-layout">
+      <aside class="legal-toc" aria-label="İçindekiler">
+        <h2>İçindekiler</h2>
+        <ul>
+          <li><a href="#uygulama-ici">1. Uygulama İçinden Silme</a></li>
+          <li><a href="#eposta-talebi">2. E-posta ile Silme Talebi</a></li>
+          <li><a href="#neler-silinir">3. Silinen Veri Kapsamı</a></li>
+          <li><a href="#abonelik-notu">4. Aktif Abonelikler</a></li>
+        </ul>
+      </aside>
+
+      <article class="legal-content">
+        <section id="uygulama-ici">
+          <h2>1. Uygulama İçinden Anında Silme</h2>
+          <p>WellBe cihazınızda kuruluysa verilerinizi birkaç saniyede kendiniz temizleyebilirsiniz:</p>
+          <ul>
+            <li>Uygulamayı açın ve <strong>Ayarlar</strong> sekmesine gidin.</li>
+            <li><strong>Veri ve Yedek</strong> bölümünü açın.</li>
+            <li>Yalnızca buluttaki hassas kayıtları silmek için <strong>Buluttaki hassas kopyaları sil</strong> seçeneğini, tüm yerel ve eşitlenen kayıtları sıfırlamak için <strong>Tüm Verileri Sil</strong> seçeneğini kullanın.</li>
+            <li>Hesabınızın bağlantısını kesmek için <strong>Hesap</strong> bölümünden çıkış yapın.</li>
+          </ul>
+        </section>
+
+        <section id="eposta-talebi">
+          <h2>2. E-posta ile Hesap Silme Talebi</h2>
+          <p>
+            Uygulamayı cihazınızdan kaldırdıysanız veya Firebase kimlik doğrulama hesabınızın ve tüm bulut kayıtlarınızın kalıcı olarak silinmesini istiyorsanız, hesapta kullandığınız e-posta adresinden bize yazabilirsiniz:
+          </p>
+          <div class="callout">
+            <strong>E-posta:</strong> <a data-contact-email href="mailto:msafakkus@gmail.com" style="color:var(--primary);text-decoration:underline;">msafakkus@gmail.com</a><br>
+            <strong>Konu:</strong> WellBe Hesap ve Veri Silme Talebi
+          </div>
+          <p>
+            Kimlik doğrulamasının ardından hesabınız ve ilişkili tüm bulut verileriniz en geç <strong>7 iş günü</strong> içinde kalıcı olarak silinir ve size onay e-postası gönderilir.
+          </p>
+        </section>
+
+        <section id="neler-silinir">
+          <h2>3. Silinen Veri Kapsamı</h2>
+          <div class="compare-table-wrap">
+            <table class="compare-table">
+              <thead>
+                <tr>
+                  <th>Veri Türü</th>
+                  <th>Silme Sonucu</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>Firebase hesap kaydı ve profil tercihleri</td>
+                  <td class="check-yes">Kalıcı olarak silinir</td>
+                </tr>
+                <tr>
+                  <td>Buluta eşitlenen günlük özetler, görevler, özel hedefler ve notlar</td>
+                  <td class="check-yes">Kalıcı olarak silinir</td>
+                </tr>
+                <tr>
+                  <td>Cihaz içi yerel veritabanı</td>
+                  <td>Uygulama içi silme veya uygulamanın kaldırılmasıyla temizlenir</td>
+                </tr>
+                <tr>
+                  <td>Google Play satın alma fatura kayıtları</td>
+                  <td>Yasal muhasebe yükümlülükleri gereği Google Play tarafından saklanır</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+
+        <section id="abonelik-notu">
+          <h2>4. Aktif Abonelikler Hakkında</h2>
+          <p>
+            WellBe hesabınızı silmeniz, Google Play üzerindeki yinelenen aboneliklerinizi otomatik olarak iptal etmez. Aktif bir WellBe Pro aboneliğiniz varsa hesap silme işleminden önce <strong>Google Play → Ödemeler ve abonelikler → Abonelikler</strong> ekranından iptal etmeyi unutmayın.
+          </p>
+        </section>
+      </article>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="brand">
+        <img class="brand-icon" src="assets/app-icon.png" alt="WellBe ikonu" width="28" height="28">
+        <span>WellBe</span>
+      </div>
+      <nav class="footer-links" aria-label="Alt bilgi bağlantıları">
+        <a href="index.html">Ana Sayfa</a>
+        <a href="privacy.html">Gizlilik Politikası</a>
+        <a href="terms.html">Kullanım Koşulları</a>
+        <a href="delete-account.html">Hesap ve Veri Silme</a>
+        <a data-contact-email href="mailto:msafakkus@gmail.com">İletişim</a>
+      </nav>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
