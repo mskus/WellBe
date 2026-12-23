@@ -3,12 +3,12 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>WellBe — Günlük Yaşam Kalitesi, Sağlık ve Cihazlar Arası Paylaşım</title>
-  <meta name="description" content="WellBe; Android ve macOS için günlük yaşam kalitesi puanı, uyku ve sağlık takibi, görevler, notlar ve yerel ağda şifreli hızlı dosya paylaşımı sunan gizlilik odaklı uygulama.">
-  <meta property="og:title" content="WellBe — Android &amp; macOS Yaşam Kalitesi Uygulaması">
-  <meta property="og:description" content="Uyku, ekran dengesi, alışkanlıklar, notlar, 4 ortak widget ve yerel ağda şifreli dosya paylaşımı tek uygulamada.">
+  <title>WellBe — Android ve macOS Arasında Hızlı Dosya &amp; Bildirim Paylaşımı</title>
+  <meta name="description" content="WellBe; Android telefonun ile Mac’in arasında bulut veya hesap gerektirmeden aynı Wi-Fi ağında şifreli dosya, pano ve uygulama ikonlu canlı bildirim paylaşımı sunar.">
+  <meta property="og:title" content="WellBe — Android &amp; macOS Dosya ve Bildirim Paylaşımı">
+  <meta property="og:description" content="Aynı Wi-Fi ağında şifreli dosya aktarımı, pano eşitleme ve telefon bildirimlerini Mac’te canlı görüntüleme. Ayrıca günlük yaşam kalitesi ve alışkanlık takibi.">
   <meta property="og:type" content="website">
-  <meta property="og:image" content="assets/app-icon.png">
+  <meta property="og:image" content="assets/videos/wellbe-quickshare-poster.png">
   <link rel="icon" type="image/png" href="assets/favicon.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -27,8 +27,8 @@
 
       <nav class="nav-links" data-nav-links aria-label="Ana gezinme">
         <a href="#videolar">Videolar</a>
-        <a href="#galeri">Görseller</a>
-        <a href="#ozellikler">Özellikler</a>
+        <a href="#paylasim-ozellikleri">Paylaşım</a>
+        <a href="#diger-ozellikler">Günlük Takip</a>
         <a href="#indir">İndir</a>
         <a href="#pro">WellBe Pro</a>
         <a href="privacy.html">Gizlilik</a>
@@ -52,19 +52,22 @@
   </header>
 
   <main id="icerik">
+    <!-- HERO: PRIMARY FOCUS ON FILE & NOTIFICATION SHARING -->
     <section class="hero">
       <div class="container hero-grid">
         <div>
           <div class="pill-badge">
             <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-              <path d="M12 2l3.09 6.26L22 9.27l-5 4.87L18.18 22 12 18.56 5.82 22 7 14.14 2 9.27l6.91-1.01L12 2z"></path>
+              <path d="M4 12v8a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-8"></path>
+              <polyline points="16 6 12 2 8 6"></polyline>
+              <line x1="12" y1="2" x2="12" y2="15"></line>
             </svg>
-            <span>Android &amp; macOS · v0.6.0</span>
+            <span>Android ↔ macOS · Yerel Wi-Fi · v0.6.0</span>
           </div>
 
-          <h1>Günlük dengen, alışkanlıkların ve cihazlar arası paylaşım tek yerde.</h1>
+          <h1>Android ve Mac arasında anında dosya ve bildirim paylaşımı.</h1>
           <p class="hero-lead">
-            WellBe; uyku, ekran dengesi, su, vücut ölçümleri, görevler ve notlarını tek bir günlük yaşam kalitesi puanında birleştirir. Aynı ağdaki telefonun ile Mac’in arasında bulut olmadan dosya ve bildirim paylaşmanı sağlar.
+            WellBe, aynı Wi-Fi ağındaki Android telefonun ile Mac’in arasında bulut veya hesap gerektirmeden şifreli dosya, pano ve uygulama ikonlu canlı bildirim paylaşımı yapar. Tek QR eşleştirmesinden sonra arka planda otomatik bağlanır.
           </p>
 
           <div class="hero-ctas">
@@ -74,52 +77,101 @@
                 <polyline points="7 10 12 15 17 10"></polyline>
                 <line x1="12" y1="15" x2="12" y2="3"></line>
               </svg>
-              <span>Uygulamayı İndir</span>
+              <span>Android &amp; macOS İndir</span>
             </a>
-            <a class="btn btn-secondary" href="#ozellikler">Özellikleri İncele</a>
+            <a class="btn btn-secondary" href="#videolar">Nasıl Çalışır? İzle</a>
           </div>
 
           <div class="trust-row">
             <span class="trust-item">
               <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
-              </svg>
-              <span>Yerel öncelikli gizlilik</span>
-            </span>
-            <span class="trust-item">
-              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                 <rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect>
                 <path d="M7 11V7a5 5 0 0 1 10 0v4"></path>
               </svg>
-              <span>Yerel ağda şifreli paylaşım</span>
+              <span>TLS 1.3 yerel şifreli aktarım</span>
+            </span>
+            <span class="trust-item">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9"></path>
+                <path d="M13.73 21a2 2 0 0 1-3.46 0"></path>
+              </svg>
+              <span>Uygulama ikonlu canlı bildirimler</span>
             </span>
             <span class="trust-item">
               <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                 <polyline points="20 6 9 17 4 12"></polyline>
               </svg>
-              <span>Android + macOS eşitleme</span>
+              <span>Hesap açmadan da çalışır</span>
             </span>
           </div>
         </div>
 
         <aside class="preview-shell" aria-label="WellBe arayüz önizlemesi">
           <div class="preview-tabs" role="tablist" aria-label="Ekran önizleme sekmeleri">
-            <button class="preview-tab" type="button" role="tab" aria-selected="true" data-preview-tab="today">Bugün</button>
-            <button class="preview-tab" type="button" role="tab" aria-selected="false" data-preview-tab="heatmap">Isı Haritası</button>
-            <button class="preview-tab" type="button" role="tab" aria-selected="false" data-preview-tab="share">Paylaşım</button>
+            <button class="preview-tab" type="button" role="tab" aria-selected="true" data-preview-tab="share">Dosya &amp; Bildirim</button>
             <button class="preview-tab" type="button" role="tab" aria-selected="false" data-preview-tab="widgets">Widget’lar</button>
+            <button class="preview-tab" type="button" role="tab" aria-selected="false" data-preview-tab="today">Bugün</button>
+            <button class="preview-tab" type="button" role="tab" aria-selected="false" data-preview-tab="heatmap">Isı Haritası</button>
           </div>
 
-          <div class="preview-panel is-active" data-preview-panel="today" role="tabpanel">
+          <div class="preview-panel is-active" data-preview-panel="share" role="tabpanel">
             <div class="mock-top">
               <div class="mock-brand">
                 <img src="assets/app-icon.png" alt="" width="24" height="24" style="border-radius:6px;">
-                <span>WellBe</span>
+                <span>Yerel Ağ Hızlı Paylaşım</span>
+              </div>
+              <span class="meta-chip" style="color:var(--emerald);">Şifreli Bağlı</span>
+            </div>
+            <div style="display:grid;gap:9px;">
+              <div class="mini-metric">
+                <div class="mini-metric-label">Android ↔ Mac Dosya Aktarımı</div>
+                <div class="mini-metric-val" style="font-size:0.88rem;">rapor-taslak.pdf · 4,2 MB · Bulutsuz anında iletildi</div>
+              </div>
+              <div class="mini-metric">
+                <div class="mini-metric-label">Canlı Bildirim Yansıtma</div>
+                <div class="mini-metric-val" style="font-size:0.88rem;">Telefon bildirimleri gönderen uygulama ikonuyla Mac’te açılır</div>
+              </div>
+              <div class="mini-metric">
+                <div class="mini-metric-label">Pano &amp; Menü Çubuğu Kısayolu</div>
+                <div class="mini-metric-val" style="font-size:0.88rem;">Mac üst menüden tek tıkla dosya veya kopyalanan metni gönder</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="preview-panel" data-preview-panel="widgets" role="tabpanel">
+            <div class="mock-top">
+              <strong style="font-size:0.95rem;">Android &amp; macOS Ortak Widget’lar</strong>
+              <span class="meta-chip">4 Widget</span>
+            </div>
+            <div class="mini-metrics">
+              <div class="mini-metric">
+                <div class="mini-metric-label">Dosya Paylaşımı</div>
+                <div class="mini-metric-val">Tek tıkla paylaşım</div>
+              </div>
+              <div class="mini-metric">
+                <div class="mini-metric-label">Günlük Özet</div>
+                <div class="mini-metric-val">Puan, görev, su ve uyku</div>
+              </div>
+              <div class="mini-metric">
+                <div class="mini-metric-label">Su Takibi</div>
+                <div class="mini-metric-val">Hızlı bardak ekleme</div>
+              </div>
+              <div class="mini-metric">
+                <div class="mini-metric-label">Isı Haritası</div>
+                <div class="mini-metric-val">Son 28 gün özeti</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="preview-panel" data-preview-panel="today" role="tabpanel">
+            <div class="mock-top">
+              <div class="mock-brand">
+                <img src="assets/app-icon.png" alt="" width="24" height="24" style="border-radius:6px;">
+                <span>WellBe Bugün</span>
                 <span class="tier-chip">PRO</span>
               </div>
               <span class="meta-chip tabular">Gün başlangıcı 04:00</span>
             </div>
-
             <div class="score-row">
               <div class="score-ring" aria-label="Günlük puan 84 üzerinden 100">
                 <div class="score-ring-inner tabular">
@@ -146,13 +198,6 @@
                 </div>
               </div>
             </div>
-
-            <div class="mini-metric">
-              <div class="mini-metric-label">Hızlı Not · Bugün</div>
-              <div class="mini-metric-val" style="font-weight:500;font-size:0.86rem;color:var(--text-secondary);margin-top:2px;">
-                Akşam yürüyüşü sonrası uyku kalitesi belirgin biçimde arttı.
-              </div>
-            </div>
           </div>
 
           <div class="preview-panel" data-preview-panel="heatmap" role="tabpanel">
@@ -170,88 +215,30 @@
               <div class="hm-cell hm-l2"></div><div class="hm-cell hm-l3"></div><div class="hm-cell hm-l4"></div><div class="hm-cell hm-l4"></div><div class="hm-cell hm-l4"></div><div class="hm-cell hm-l3"></div><div class="hm-cell hm-l4"></div>
             </div>
           </div>
-
-          <div class="preview-panel" data-preview-panel="share" role="tabpanel">
-            <div class="mock-top">
-              <strong style="font-size:0.95rem;">Yerel Ağ Hızlı Paylaşım</strong>
-              <span class="meta-chip" style="color:var(--emerald);">Şifreli Bağlı</span>
-            </div>
-            <div style="display:grid;gap:8px;">
-              <div class="mini-metric">
-                <div class="mini-metric-label">Android → Mac Dosya Aktarımı</div>
-                <div class="mini-metric-val" style="font-size:0.88rem;">rapor-taslak.pdf · 4,2 MB · Anında iletildi</div>
-              </div>
-              <div class="mini-metric">
-                <div class="mini-metric-label">Pano Eşitleme</div>
-                <div class="mini-metric-val" style="font-size:0.88rem;">Tek dokunuşla Mac ve telefon arasında metin paylaşımı</div>
-              </div>
-              <div class="mini-metric">
-                <div class="mini-metric-label">Canlı Bildirim Yansıtma</div>
-                <div class="mini-metric-val" style="font-size:0.88rem;">Telefon bildirimleri uygulama ikonu ile Mac’te görünür</div>
-              </div>
-            </div>
-          </div>
-
-          <div class="preview-panel" data-preview-panel="widgets" role="tabpanel">
-            <div class="mock-top">
-              <strong style="font-size:0.95rem;">Android &amp; macOS Ortak Widget’lar</strong>
-              <span class="meta-chip">4 Widget</span>
-            </div>
-            <div class="mini-metrics">
-              <div class="mini-metric">
-                <div class="mini-metric-label">Günlük Özet</div>
-                <div class="mini-metric-val">Puan, görev, su ve uyku</div>
-              </div>
-              <div class="mini-metric">
-                <div class="mini-metric-label">Su Takibi</div>
-                <div class="mini-metric-val">Hızlı bardak ekleme</div>
-              </div>
-              <div class="mini-metric">
-                <div class="mini-metric-label">Dosya Paylaşımı</div>
-                <div class="mini-metric-val">Tek tıkla paylaşım</div>
-              </div>
-              <div class="mini-metric">
-                <div class="mini-metric-label">Isı Haritası</div>
-                <div class="mini-metric-val">Son 28 gün özeti</div>
-              </div>
-            </div>
-          </div>
         </aside>
       </div>
     </section>
 
+    <!-- VIDEOS: QUICK SHARE FIRST -->
     <section class="section" id="videolar">
       <div class="container">
         <div class="section-header">
           <div class="section-eyebrow">Videolu Tanıtım</div>
-          <h2>WellBe ne yapar? 30 saniyede izle</h2>
-          <p>Günlük yaşam kalitesi puanı, yerel ağda şifreli paylaşım ve ortak widget’ların çalışma akışını doğrudan videolardan incele.</p>
+          <h2>Dosya ve bildirim paylaşımı nasıl çalışır?</h2>
+          <p>Android ve Mac arasında yerel ağ paylaşımını, ortak widget’ları ve isteğe bağlı günlük takip araçlarını videolardan izle.</p>
         </div>
 
         <div class="video-grid">
-          <article class="video-card">
-            <div class="video-frame">
-              <video controls playsinline preload="metadata" poster="assets/videos/wellbe-overview-poster.png">
-                <source src="assets/videos/wellbe-overview.mp4" type="video/mp4">
-              </video>
-            </div>
-            <div class="video-body">
-              <span class="video-tag">01 · Günlük Puan</span>
-              <h3>Yaşam Kalitesi Puanı ve Isı Haritası</h3>
-              <p>Uyku, su, görevler ve ekran dengesi 0–100 puanda birleşir; esnek gün başlangıcı gece geç yatanlara uyum sağlar.</p>
-            </div>
-          </article>
-
-          <article class="video-card">
+          <article class="video-card" style="border-color:var(--border-strong);">
             <div class="video-frame">
               <video controls playsinline preload="metadata" poster="assets/videos/wellbe-quickshare-poster.png">
                 <source src="assets/videos/wellbe-quickshare.mp4" type="video/mp4">
               </video>
             </div>
             <div class="video-body">
-              <span class="video-tag">02 · Hızlı Paylaşım</span>
+              <span class="video-tag">Ana Özellik · Dosya &amp; Bildirim</span>
               <h3>Android ↔ macOS Yerel Paylaşım</h3>
-              <p>Bulut veya hesap gerektirmeden aynı Wi-Fi ağında şifreli dosya, pano ve uygulama ikonlu telefon bildirimlerini aktar.</p>
+              <p>Bulut veya hesap gerektirmeden aynı Wi-Fi ağında şifreli dosya, pano ve uygulama ikonlu telefon bildirimlerini anında aktar.</p>
             </div>
           </article>
 
@@ -262,100 +249,38 @@
               </video>
             </div>
             <div class="video-body">
-              <span class="video-tag">03 · Widget &amp; Tema</span>
-              <h3>4 Ortak Widget ve Renk Paletleri</h3>
-              <p>Günlük Özet, Su Takibi, Dosya Paylaşımı ve Isı Haritası widget’ları Android ve macOS’ta aynı yuvarlak tasarımla çalışır.</p>
+              <span class="video-tag">02 · Ortak Widget’lar</span>
+              <h3>Dosya Paylaşımı ve Masaüstü Widget’ları</h3>
+              <p>Dosya Paylaşımı, Günlük Özet, Su Takibi ve Isı Haritası widget’ları Android ve macOS’ta aynı yuvarlak tasarımla çalışır.</p>
+            </div>
+          </article>
+
+          <article class="video-card">
+            <div class="video-frame">
+              <video controls playsinline preload="metadata" poster="assets/videos/wellbe-overview-poster.png">
+                <source src="assets/videos/wellbe-overview.mp4" type="video/mp4">
+              </video>
+            </div>
+            <div class="video-body">
+              <span class="video-tag">03 · Günlük Takip</span>
+              <h3>Yaşam Kalitesi Puanı ve Isı Haritası</h3>
+              <p>Uyku, su, görevler ve ekran dengesi 0–100 puanda birleşir; esnek gün başlangıcı gece geç yatanlara uyum sağlar.</p>
             </div>
           </article>
         </div>
       </div>
     </section>
 
-    <section class="section" id="galeri">
+    <!-- CORE SHARING FEATURES -->
+    <section class="section" id="paylasim-ozellikleri">
       <div class="container">
         <div class="section-header">
-          <div class="section-eyebrow">Uygulama Görselleri</div>
-          <h2>Gerçek ekranlardan sade kullanım deneyimi</h2>
-          <p>Ekran görüntülerine tıklayarak tam boyutta inceleyebilirsin.</p>
-        </div>
-
-        <div class="gallery-grid">
-          <article class="shot-card">
-            <button type="button" class="phone-bezel" data-zoom-src="assets/screenshots/android-today.png" data-zoom-alt="WellBe Android Bugün ekranı — Günlük yaşam kalitesi puanı, uyku ve sağlık özeti" aria-label="Android Bugün ekran görüntüsünü büyüt">
-              <img src="assets/screenshots/android-today.png" alt="WellBe Android Bugün ekranı" loading="lazy">
-            </button>
-            <div class="shot-info">
-              <span class="video-tag">Android · Bugün Ekranı</span>
-              <h3 style="margin-top:8px;">Tek bakışta günlük denge</h3>
-              <p>Günün yaşam kalitesi puanını, uyku süresini, ruh hâlini ve odak hedeflerini dağınıklık olmadan üst bölümde gör.</p>
-              <ul class="shot-bullets">
-                <li>0–100 yaşam kalitesi puanı ve hızlı ruh hâli kaydı</li>
-                <li>Health Connect ile çift saymayan uyku ve adım özeti</li>
-                <li>Esnek gün başlangıç saatine göre doğru günlük kayıt</li>
-              </ul>
-            </div>
-          </article>
-
-          <article class="shot-card">
-            <button type="button" class="phone-bezel" data-zoom-src="assets/screenshots/android-today-scroll.png" data-zoom-alt="WellBe Android görevler, alışkanlık takibi ve hızlı notlar bölümü" aria-label="Android Görevler ve Hedefler ekran görüntüsünü büyüt">
-              <img src="assets/screenshots/android-today-scroll.png" alt="WellBe Android Görevler ve Hedefler ekranı" loading="lazy">
-            </button>
-            <div class="shot-info">
-              <span class="video-tag">Android · Görevler &amp; Alışkanlıklar</span>
-              <h3 style="margin-top:8px;">Su, özel hedefler ve notlar bir arada</h3>
-              <p>Su, sigara veya kendi oluşturduğun alışkanlıkları tek dokunuşla güncelle; günlük notlarını hızlıca kaydet.</p>
-              <ul class="shot-bullets">
-                <li>Kaldırılabilir veya sabitlenebilir esnek alışkanlık kartları</li>
-                <li>Etiketlenebilir ve aranabilir kişisel Notlar ekranı</li>
-                <li>Android ve macOS arasında isteğe bağlı güvenli eşitleme</li>
-              </ul>
-            </div>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <section class="section" id="ozellikler">
-      <div class="container">
-        <div class="section-header">
-          <div class="section-eyebrow">Özellikler</div>
-          <h2>Sade arayüz, günlük rutine gerçek uyum</h2>
-          <p>Karmaşık paneller yerine sadece karar almanı kolaylaştıran metrikler ve iki platformda tutarlı deneyim.</p>
+          <div class="section-eyebrow">Cihazlar Arası Paylaşım</div>
+          <h2>Telefonun ve Mac’in tek cihaz gibi çalışsın</h2>
+          <p>Verilerin hiçbir üçüncü taraf sunucuya uğramadan doğrudan kendi yerel ağında, uçtan uca şifreli olarak taşınır.</p>
         </div>
 
         <div class="bento-grid">
-          <article class="card">
-            <div class="card-icon" aria-hidden="true">
-              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                <circle cx="12" cy="12" r="10"></circle>
-                <path d="M12 6v6l4 2"></path>
-              </svg>
-            </div>
-            <h3>0–100 Günlük Puan ve Esnek Gün Başlangıcı</h3>
-            <p>Ruh hâli, uyku, hareket, görevler ve ekran dengesini tek puanda toplar. Gece geç yatıyorsan gün başlangıç saatini (ör. 04:00) kendin seçebilirsin.</p>
-          </article>
-
-          <article class="card">
-            <div class="card-icon" aria-hidden="true">
-              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                <path d="M22 12h-4l-3 9L9 3l-3 9H2"></path>
-              </svg>
-            </div>
-            <h3>Health Connect, Uyku ve Vücut Ölçümleri</h3>
-            <p>Uyku süresi, adım, egzersiz, nabız, kilo ve yağ oranını Health Connect üzerinden okur ya da elle kaydetmeni sağlar. Farklı kaynaklardan gelen uyku kayıtlarını çift saymaz.</p>
-          </article>
-
-          <article class="card">
-            <div class="card-icon" aria-hidden="true">
-              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                <path d="M9 11l3 3L22 4"></path>
-                <path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"></path>
-              </svg>
-            </div>
-            <h3>Görevler, Alışkanlıklar ve Notlar</h3>
-            <p>Su, sigara veya kendi özel hedeflerini dilediğin gibi ekle, sabitle veya kaldır. Etiketlenebilir ve aranabilir notlarla gününü tek yerden takip et.</p>
-          </article>
-
           <article class="card">
             <div class="card-icon" aria-hidden="true">
               <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
@@ -364,44 +289,42 @@
                 <line x1="12" y1="2" x2="12" y2="15"></line>
               </svg>
             </div>
-            <h3>Yerel Ağda Hızlı Paylaşım ve Bildirimler</h3>
-            <p>QR kod ile eşleşen telefonun ve Mac’in arasında hesap açmadan bile yerel Wi-Fi üzerinden şifreli dosya, pano ve bildirim paylaşımı yap.</p>
+            <h3>Bulutsuz Hızlı Dosya &amp; Pano Gönderimi</h3>
+            <p>Fotoğraf, PDF, belge veya kopyaladığın metni Android’den Mac’e ya da Mac üst menü çubuğundan telefona tek tıkla gönder. Hesap açmadan da çalışır.</p>
           </article>
 
           <article class="card">
             <div class="card-icon" aria-hidden="true">
               <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                <rect x="3" y="3" width="7" height="7" rx="2"></rect>
-                <rect x="14" y="3" width="7" height="7" rx="2"></rect>
-                <rect x="14" y="14" width="7" height="7" rx="2"></rect>
-                <rect x="3" y="14" width="7" height="7" rx="2"></rect>
+                <path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9"></path>
+                <path d="M13.73 21a2 2 0 0 1-3.46 0"></path>
               </svg>
             </div>
-            <h3>4 Ortak Masaüstü ve Ana Ekran Widget’ı</h3>
-            <p>Günlük Özet, Su Takibi, Dosya Paylaşımı ve Isı Haritası widget’ları yuvarlatılmış tasarımıyla hem Android ana ekranında hem macOS masaüstünde çalışır.</p>
+            <h3>Uygulama İkonlu Canlı Bildirim Yansıtma</h3>
+            <p>Telefonuna gelen mesaj, arama ve seçtiğin uygulama bildirimleri gönderen uygulamanın gerçek ikonuyla birlikte Mac bildirim merkezinde görünür.</p>
           </article>
 
           <article class="card">
             <div class="card-icon" aria-hidden="true">
               <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                <line x1="18" y1="20" x2="18" y2="10"></line>
-                <line x1="12" y1="20" x2="12" y2="4"></line>
-                <line x1="6" y1="20" x2="6" y2="14"></line>
+                <rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect>
+                <path d="M7 11V7a5 5 0 0 1 10 0v4"></path>
               </svg>
             </div>
-            <h3>Detaylı Raporlar ve Kişisel Renk Paletleri</h3>
-            <p>WellBe Pro ile 7/30/90 günlük eğilimleri, haftalık karşılaştırmaları, tutarlılık ısı haritasını ve Kömür Kehribar dahil 7 tema paletini aç.</p>
+            <h3>Tek QR Eşleştirme ve Otomatik Bağlantı</h3>
+            <p>İlk kurulumda QR kod ile güvenilir eşleştirme yap; sonrasında telefon ekranı kapalıyken bile aynı ağa girdiğinde mTLS şifrelemeyle otomatik bağlansın.</p>
           </article>
         </div>
       </div>
     </section>
 
+    <!-- DOWNLOAD -->
     <section class="section" id="indir">
       <div class="container">
         <div class="section-header">
           <div class="section-eyebrow">İndirme</div>
           <h2>Android ve macOS için hazır</h2>
-          <p>En güncel sürümleri Google Play veya GitHub Releases üzerinden güvenle indirebilirsin.</p>
+          <p>İki cihazına da kur, QR kodla eşleştir ve anında dosya ve bildirim paylaşmaya başla.</p>
         </div>
 
         <div class="download-grid">
@@ -415,7 +338,7 @@
             <div>
               <h3 style="margin:0 0 6px;font-size:1.25rem;">WellBe Android</h3>
               <p style="margin:0;color:var(--text-secondary);font-size:0.94rem;">
-                Health Connect, ekran süresi dengesi, 4 ana ekran widget’ı, notlar ve Mac ile anlık yerel paylaşım.
+                Mac ile şifreli yerel dosya/pano paylaşımı, canlı bildirim yansıtma, 4 ana ekran widget’ı ve günlük takip araçları.
               </p>
             </div>
             <div class="download-meta">
@@ -440,7 +363,7 @@
             <div>
               <h3 style="margin:0 0 6px;font-size:1.25rem;">WellBe macOS</h3>
               <p style="margin:0;color:var(--text-secondary);font-size:0.94rem;">
-                Menü çubuğu kısayolu, masaüstü WidgetKit eklentisi, telefon bildirimlerini uygulama ikonuyla görüntüleme ve hızlı dosya paylaşımı.
+                Menü çubuğundan dosya ve pano gönderme, telefon bildirimlerini uygulama ikonuyla görüntüleme ve masaüstü WidgetKit eklentisi.
               </p>
             </div>
             <div class="download-meta">
@@ -450,18 +373,98 @@
             </div>
             <div class="download-actions">
               <a class="btn btn-primary" data-github-releases href="https://github.com/mskus/WellBe/releases/latest" target="_blank" rel="noopener noreferrer">macOS Sürümünü İndir</a>
-              <a class="btn btn-secondary" data-github-repo href="https://github.com/msafakkus/WellBe" target="_blank" rel="noopener noreferrer">GitHub Deposu</a>
+              <a class="btn btn-secondary" data-github-repo href="https://github.com/mskus/WellBe" target="_blank" rel="noopener noreferrer">GitHub Deposu</a>
             </div>
           </article>
         </div>
       </div>
     </section>
 
+    <!-- SECONDARY FEATURES: DAILY TRACKING, HEALTH, HABITS & GALLERY -->
+    <section class="section" id="diger-ozellikler">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-eyebrow">Ek Günlük Takip Araçları</div>
+          <h2>Paylaşımın yanında günlük düzenin de elinin altında</h2>
+          <p>Dilersen uyku, su, ekran süresi, görevler ve kişisel notlarını da aynı uygulama içinde sade biçimde takip edebilirsin.</p>
+        </div>
+
+        <div class="bento-grid" style="margin-bottom:28px;">
+          <article class="card">
+            <div class="card-icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="12" r="10"></circle>
+                <path d="M12 6v6l4 2"></path>
+              </svg>
+            </div>
+            <h3>0–100 Günlük Puan ve Esnek Gün Başlangıcı</h3>
+            <p>Ruh hâli, uyku, hareket, görevler ve ekran dengesini tek puanda toplar. Gece geç yatıyorsan gün başlangıç saatini (ör. 04:00) kendin seç.</p>
+          </article>
+
+          <article class="card">
+            <div class="card-icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M22 12h-4l-3 9L9 3l-3 9H2"></path>
+              </svg>
+            </div>
+            <h3>Health Connect, Uyku ve Vücut Ölçümleri</h3>
+            <p>Uyku süresi, adım, egzersiz, kilo ve yağ oranını Health Connect’ten okur veya elle kaydeder. Farklı kaynaklardan gelen uyku kayıtlarını çift saymaz.</p>
+          </article>
+
+          <article class="card">
+            <div class="card-icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M9 11l3 3L22 4"></path>
+                <path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"></path>
+              </svg>
+            </div>
+            <h3>Görevler, Alışkanlıklar, Notlar ve Raporlar</h3>
+            <p>Su, sigara veya özel hedeflerini ekle, etiketli notlar tut; Pro ile 7/30/90 günlük raporları, ısı haritasını ve 7 renk paletini aç.</p>
+          </article>
+        </div>
+
+        <div class="gallery-grid" id="galeri">
+          <article class="shot-card">
+            <button type="button" class="phone-bezel" data-zoom-src="assets/screenshots/android-today.png" data-zoom-alt="WellBe Android Bugün ekranı — Günlük yaşam kalitesi puanı, uyku ve sağlık özeti" aria-label="Android Bugün ekran görüntüsünü büyüt">
+              <img src="assets/screenshots/android-today.png" alt="WellBe Android Bugün ekranı" loading="lazy">
+            </button>
+            <div class="shot-info">
+              <span class="video-tag">Android · Bugün Ekranı</span>
+              <h3 style="margin-top:8px;">Tek bakışta günlük denge</h3>
+              <p>Günün yaşam kalitesi puanını, uyku süresini ve sağlık özetini dağınıklık olmadan üst bölümde gör. Büyütmek için görsele tıkla.</p>
+              <ul class="shot-bullets">
+                <li>0–100 yaşam kalitesi puanı ve hızlı ruh hâli kaydı</li>
+                <li>Health Connect ile çift saymayan uyku ve adım özeti</li>
+                <li>Esnek gün başlangıç saatine göre doğru günlük kayıt</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="shot-card">
+            <button type="button" class="phone-bezel" data-zoom-src="assets/screenshots/android-today-scroll.png" data-zoom-alt="WellBe Android görevler, alışkanlık takibi ve hızlı notlar bölümü" aria-label="Android Görevler ve Hedefler ekran görüntüsünü büyüt">
+              <img src="assets/screenshots/android-today-scroll.png" alt="WellBe Android Görevler ve Hedefler ekranı" loading="lazy">
+            </button>
+            <div class="shot-info">
+              <span class="video-tag">Android · Görevler &amp; Notlar</span>
+              <h3 style="margin-top:8px;">Su, özel hedefler ve notlar bir arada</h3>
+              <p>Su, sigara veya kendi oluşturduğun alışkanlıkları tek dokunuşla güncelle; günlük notlarını hızlıca kaydet.</p>
+              <ul class="shot-bullets">
+                <li>Kaldırılabilir veya sabitlenebilir esnek alışkanlık kartları</li>
+                <li>Etiketlenebilir ve aranabilir kişisel Notlar ekranı</li>
+                <li>Android ve macOS arasında isteğe bağlı güvenli eşitleme</li>
+              </ul>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- WELLBE PRO -->
     <section class="section" id="pro">
       <div class="container">
         <div class="section-header">
           <div class="section-eyebrow">WellBe Pro</div>
-          <h2>Ücretsiz başla, istersen tek tıkla Pro’ya geç</h2>
+          <h2>Dosya ve bildirim paylaşımı ücretsiz, istersen Pro’ya geç</h2>
           <p>Android üzerinden alınan Pro üyeliğin, aynı hesapla giriş yaptığında macOS uygulamasında da otomatik olarak etkinleşir.</p>
         </div>
 
@@ -513,17 +516,17 @@
             </thead>
             <tbody>
               <tr>
-                <td>Günlük yaşam kalitesi puanı, uyku, sağlık ve görev takibi</td>
-                <td class="check-yes">Dahil</td>
-                <td class="check-yes">Dahil</td>
-              </tr>
-              <tr>
-                <td>Android &amp; macOS yerel ağ dosya paylaşımı ve bildirim yansıtma</td>
+                <td>Android &amp; macOS yerel ağ dosya, pano ve canlı bildirim paylaşımı</td>
                 <td class="check-yes">Dahil</td>
                 <td class="check-yes">Dahil</td>
               </tr>
               <tr>
                 <td>4 ortak ana ekran ve masaüstü widget’ı</td>
+                <td class="check-yes">Dahil</td>
+                <td class="check-yes">Dahil</td>
+              </tr>
+              <tr>
+                <td>Günlük yaşam kalitesi puanı, uyku, sağlık ve görev takibi</td>
                 <td class="check-yes">Dahil</td>
                 <td class="check-yes">Dahil</td>
               </tr>
@@ -548,6 +551,7 @@
       </div>
     </section>
 
+    <!-- FAQ -->
     <section class="section" id="sss">
       <div class="container">
         <div class="section-header">
@@ -558,27 +562,27 @@
         <div class="faq-list">
           <div class="faq-item" data-open="false">
             <button class="faq-btn" type="button" data-faq-btn aria-expanded="false">
-              <span>Hesap açmadan telefon ile Mac arasında dosya paylaşabilir miyim?</span>
+              <span>Hesap açmadan telefon ile Mac arasında dosya ve bildirim paylaşabilir miyim?</span>
               <span aria-hidden="true">+</span>
             </button>
             <div class="faq-answer">
-              Evet. Google veya e-posta hesabı bağlamadan da aynı Wi-Fi ağındaki Android telefonun ile Mac’ini QR kod ile eşleştirip şifreli dosya ve pano paylaşımı yapabilirsin.
+              Evet. Google veya e-posta hesabı bağlamadan da aynı Wi-Fi ağındaki Android telefonun ile Mac’ini QR kod ile eşleştirip şifreli dosya, pano ve bildirim paylaşımı yapabilirsin.
             </div>
           </div>
 
           <div class="faq-item" data-open="false">
             <button class="faq-btn" type="button" data-faq-btn aria-expanded="false">
-              <span>Uyku ve sağlık verilerim buluta veya üçüncü taraflara gönderiliyor mu?</span>
+              <span>Gönderdiğim dosyalar veya bildirimler buluta kaydediliyor mu?</span>
               <span aria-hidden="true">+</span>
             </button>
             <div class="faq-answer">
-              Hayır. Verilerin varsayılan olarak yalnızca cihazında saklanır. İstersen kendi hesabınla bulut eşitlemeyi açabilirsin; sağlık verilerin hiçbir zaman reklam veya pazarlama amacıyla kullanılmaz.
+              Hayır. Yerel ağ paylaşımı ve bildirim yansıtma tamamen iki cihaz arasında şifreli Wi-Fi bağlantısıyla gerçekleşir; hiçbir ara sunucuya veya buluta gönderilmez.
             </div>
           </div>
 
           <div class="faq-item" data-open="false">
             <button class="faq-btn" type="button" data-faq-btn aria-expanded="false">
-              <span>Gece 02:00–03:00 gibi yatıyorum, yeni gün o saatte mi başlıyor?</span>
+              <span>Gece 02:00–03:00 gibi yatıyorum, günlük takipte yeni gün o saatte mi başlıyor?</span>
               <span aria-hidden="true">+</span>
             </button>
             <div class="faq-answer">
