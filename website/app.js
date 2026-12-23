@@ -69,6 +69,37 @@ window.WELLBE_CONFIG = {
     });
   });
 
+  // Görsel büyütme (Lightbox)
+  const lightbox = document.querySelector("[data-lightbox]");
+  const lightboxImg = document.querySelector("[data-lightbox-img]");
+  const lightboxCaption = document.querySelector("[data-lightbox-caption]");
+  const lightboxClose = document.querySelector("[data-lightbox-close]");
+  if (lightbox && lightboxImg) {
+    const closeLightbox = () => {
+      lightbox.classList.remove("is-open");
+      lightbox.setAttribute("aria-hidden", "true");
+    };
+    document.querySelectorAll("[data-zoom-src]").forEach((trigger) => {
+      trigger.addEventListener("click", () => {
+        lightboxImg.setAttribute("src", trigger.getAttribute("data-zoom-src") || "");
+        lightboxImg.setAttribute("alt", trigger.getAttribute("data-zoom-alt") || "");
+        if (lightboxCaption) {
+          lightboxCaption.textContent = trigger.getAttribute("data-zoom-alt") || "";
+        }
+        lightbox.classList.add("is-open");
+        lightbox.setAttribute("aria-hidden", "false");
+        if (lightboxClose) lightboxClose.focus();
+      });
+    });
+    if (lightboxClose) lightboxClose.addEventListener("click", closeLightbox);
+    lightbox.addEventListener("click", (e) => {
+      if (e.target === lightbox) closeLightbox();
+    });
+    document.addEventListener("keydown", (e) => {
+      if (e.key === "Escape" && lightbox.classList.contains("is-open")) closeLightbox();
+    });
+  }
+
   // Dinamik GitHub & iletişim bağlantıları
   const cfg = window.WELLBE_CONFIG;
   const releasesBase = `https://github.com/${cfg.githubRepo}/releases/latest`;
